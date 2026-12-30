@@ -1,7 +1,7 @@
 // Generational: offline support. Serves the saved copy first, then refreshes it
 // in the background, so an updated index.html appears the next time you open the app.
 const PREFIX = 'generational-';
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v5';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon.svg', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', event => {
